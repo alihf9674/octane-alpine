@@ -1,4 +1,4 @@
-FROM ghcr.io/esfahanahan/php-alpine:8.3.37-pgsql-alpine3.24@sha256:c0cd6ecbdeaed8aab20cf7925eb846e6e408f825ff3bc51dc235247f8a2a0199 AS swoole
+FROM ghcr.io/esfahanahan/php-alpine:8.3.38-pgsql-alpine3.24@sha256:c0cd6ecbdeaed8aab20cf7925eb846e6e408f825ff3bc51dc235247f8a2a0199 AS swoole
 
 ENV OCTANE_SERVER=swoole
 
@@ -20,8 +20,8 @@ RUN apk add --no-cache --virtual .build-deps $PHPIZE_DEPS \
 
 FROM swoole AS swoole-pgsql-dev
 
-LABEL org.opencontainers.image.title="PHP 8.3.37 with Swoole, PostgreSQL, Supervisor, and development tools"
-LABEL org.opencontainers.image.description="PHP 8.3.37 with Swoole, PostgreSQL, Supervisor, and development tools including extensions: (bcmath, exif, gd, intl, opcache, pcntl, pdo, pdo_pgsql, redis, soap, sockets, swoole, xml, zip) based on ghcr.io/esfahanahan/php-alpine:8.3.37-pgsql-alpine3.24"
+LABEL org.opencontainers.image.title="PHP 8.3.38 with Swoole, PostgreSQL, Supervisor, and development tools"
+LABEL org.opencontainers.image.description="PHP 8.3.38 with Swoole, PostgreSQL, Supervisor, and development tools including extensions: (bcmath, exif, gd, intl, opcache, pcntl, pdo, pdo_pgsql, redis, soap, sockets, swoole, xml, zip) based on ghcr.io/esfahanahan/php-alpine:8.3.38-pgsql-alpine3.24"
 
 USER root
 
@@ -44,8 +44,8 @@ RUN curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/in
 
 FROM swoole AS swoole-pgsql
 
-LABEL org.opencontainers.image.title="PHP 8.3.37 with Swoole, PostgreSQL, and Supervisor"
-LABEL org.opencontainers.image.description="PHP 8.3.37 with Swoole, PostgreSQL, and Supervisor including extensions: (bcmath, exif, gd, intl, opcache, pcntl, pdo, pdo_pgsql, redis, soap, sockets, swoole, xml, zip) based on ghcr.io/esfahanahan/php-alpine:8.3.37-pgsql-alpine3.24"
+LABEL org.opencontainers.image.title="PHP 8.3.38 with Swoole, PostgreSQL, and Supervisor"
+LABEL org.opencontainers.image.description="PHP 8.3.38 with Swoole, PostgreSQL, and Supervisor including extensions: (bcmath, exif, gd, intl, opcache, pcntl, pdo, pdo_pgsql, redis, soap, sockets, swoole, xml, zip) based on ghcr.io/esfahanahan/php-alpine:8.3.38-pgsql-alpine3.24"
 
 USER root
 
